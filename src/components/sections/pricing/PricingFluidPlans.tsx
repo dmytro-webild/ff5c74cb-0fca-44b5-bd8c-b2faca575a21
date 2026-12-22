@@ -7,6 +7,8 @@ import { useKitMotion } from "@/components/kit/kitMotion";
 type Plan = {
   name: string;
   price: string;
+  originalPrice?: string;
+  badge?: string;
   period?: string;
   description?: string;
   features?: string[];
@@ -53,7 +55,7 @@ const DEFAULT_ITEMS: Plan[] = [
 ];
 
 const columns = (count: number) => {
-  if (count <= 1) return "mx-auto max-w-[28rem] grid-cols-1";
+  if (count <= 1) return "mx-auto max-w-[32rem] grid-cols-1";
   if (count === 2) return "grid-cols-1 lg:grid-cols-2";
   if (count === 4) return "grid-cols-1 lg:grid-cols-2 xl:grid-cols-4";
   return "grid-cols-1 lg:grid-cols-3";
@@ -132,20 +134,36 @@ export default function PricingFluidPlans({
                   imageAlt={plan.imageAlt}
                   className="flex aspect-[16/8] flex-col items-start justify-between gap-4 rounded-[var(--radius-image)] p-[clamp(0.75rem,1.4vw,1rem)] xl:aspect-[16/9]"
                 >
-                  <motion.div
-                    variants={{ hide: { opacity: 0, y: 12, scale: 0.96 }, show: { opacity: 1, y: 0, scale: 1 } }}
-                    transition={{ duration: base, ease, delay: 0.2 + index * 0.05 }}
-                    className="rounded-full border border-white/15 bg-black/30 px-3 py-1 text-white backdrop-blur-md"
-                  >
-                    <p className="whitespace-nowrap text-[length:var(--text-small)] font-medium leading-[1.4]">{plan.name}</p>
-                  </motion.div>
+                  <div className="flex flex-wrap items-center gap-2">
+                    <motion.div
+                      variants={{ hide: { opacity: 0, y: 12, scale: 0.96 }, show: { opacity: 1, y: 0, scale: 1 } }}
+                      transition={{ duration: base, ease, delay: 0.2 + index * 0.05 }}
+                      className="rounded-full border border-white/15 bg-black/40 px-3 py-1 text-white backdrop-blur-md"
+                    >
+                      <p className="whitespace-nowrap text-[length:var(--text-small)] font-medium leading-[1.4]">{plan.name}</p>
+                    </motion.div>
+                    {plan.badge && (
+                      <motion.div
+                        variants={{ hide: { opacity: 0, y: 12, scale: 0.96 }, show: { opacity: 1, y: 0, scale: 1 } }}
+                        transition={{ duration: base, ease, delay: 0.22 + index * 0.05 }}
+                        className="rounded-full border border-white/20 bg-accent/90 px-3 py-1 text-white shadow-sm backdrop-blur-md"
+                      >
+                        <p className="whitespace-nowrap text-[length:var(--text-small)] font-semibold leading-[1.4]">{plan.badge}</p>
+                      </motion.div>
+                    )}
+                  </div>
                   <motion.div
                     variants={{ hide: { opacity: 0, y: 24, scale: 0.96 }, show: { opacity: 1, y: 0, scale: 1 } }}
                     transition={{ duration: base, ease, delay: 0.25 + index * 0.05 }}
-                    className="flex max-w-full items-baseline gap-1.5 rounded-[var(--radius)] border border-white/15 bg-black/30 px-4 py-2.5 text-white backdrop-blur-md"
+                    className="flex max-w-full flex-wrap items-baseline gap-2 rounded-[var(--radius)] border border-white/15 bg-black/40 px-4 py-2.5 text-white backdrop-blur-md"
                   >
+                    {plan.originalPrice && (
+                      <span className="text-[length:var(--text-body)] font-medium text-white/50 line-through">
+                        {plan.originalPrice}
+                      </span>
+                    )}
                     <p className="whitespace-nowrap text-[length:var(--text-h1)] font-medium leading-none tracking-[-0.04em] tabular-nums">{plan.price}</p>
-                    {plan.period && <p className="whitespace-nowrap text-[length:var(--text-small)] text-white/65">{plan.period}</p>}
+                    {plan.period && <p className="whitespace-nowrap text-[length:var(--text-small)] text-white/75">{plan.period}</p>}
                   </motion.div>
                 </FluidPanel>
               </motion.div>
