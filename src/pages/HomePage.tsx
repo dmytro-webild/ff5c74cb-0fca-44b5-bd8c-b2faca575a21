@@ -160,11 +160,11 @@ export default function HomePage() {
               ]
             },
             promo: {
-              title: "Complete Bundle",
-              text: "Get all digital packs for €19.99 total.",
+              title: "Recurring Membership",
+              text: "Start your 3-day free trial for 9.99 per month (30% of original payment).",
               progress: 0.85,
               button: {
-                text: "Get Bundle",
+                text: "Start Free Trial",
                 href: "#pricing"
               }
             }
@@ -295,19 +295,19 @@ export default function HomePage() {
               }
             },
             {
-              title: "Complete Bundle",
-              heading: "Everything in one total kit",
-              description: "Access all resources, guides, and updates to scale your video channels efficiently.",
+              title: "VIP Membership",
+              heading: "Everything in one recurring pass",
+              description: "Access all resources, guides, and updates with a 3-day free trial at 30% of original payment.",
               points: [
-                "Complete content bundle",
-                "Monthly membership access",
-                "All in one resource kit"
+                "Full recurring membership access",
+                "Includes 3-day free trial",
+                "30% of original payment (9.99 per month)"
               ],
               panel: {
                 variant: "metrics",
                 icon: "grid",
                 title: "Resource Vault",
-                meta: "All Included",
+                meta: "3-Day Trial Included",
                 stats: [
                   {
                     label: "Resources",
@@ -315,9 +315,9 @@ export default function HomePage() {
                     delta: "All-in-One"
                   },
                   {
-                    label: "Bundle Price",
-                    value: "€19.99",
-                    delta: "Best Value"
+                    label: "Membership",
+                    value: "9.99/mo",
+                    delta: "30% of original"
                   }
                 ],
                 chart: [
@@ -330,7 +330,7 @@ export default function HomePage() {
                   150
                 ],
                 chartType: "line",
-                action: "Unlock Bundle"
+                action: "Start Free Trial"
               }
             }
           ]}
@@ -339,60 +339,29 @@ export default function HomePage() {
 
       <div id="pricing" data-webild-section="PricingFluidPlans" data-webild-section-id="PricingFluidPlans-1" data-section="pricing">
         <PricingFluidPlans
-          label="Flexible Access"
-          title="Choose Your"
-          mutedTitle="Success Plan"
-          description="Simple, transparent pricing for every stage of your creator journey. Access AI-powered scripts and content tools instantly."
+          label="Creator Membership"
+          title="Start Your 3-Day"
+          mutedTitle="Free Trial"
+          description="Get complete access to all AI video scripts, viral hooks, and creator toolkits for 9.99 per month (30% of original payment). Includes a 3-day free trial."
           items={[
             {
-              name: "Starter Pack",
-              price: "€4.99",
-              period: "one-time",
-              description: "Essential tools for short-form video growth.",
+              name: "Recurring VIP Membership",
+              badge: "3-Day Free Trial",
+              price: "9.99",
+              period: "per month",
+              description: "30% of original payment. Full access to all creator resources with a 3-day free trial.",
               features: [
-                "100 Video Ideas",
-                "250 Video Hooks",
-                "Immediate access"
+                "3-Day Free Trial included (Cancel anytime)",
+                "30% of original payment (9.99 per month recurring)",
+                "100 Short Video Concepts & 250 Viral Hooks",
+                "50 Production-Ready Video Scripts",
+                "Faceless Channel Starter Guide",
+                "30-Day Content Calendar & Posting Schedule",
+                "Weekly Fresh Content Pack Drops",
+                "Priority Script Requests & Creator Community Access"
               ],
               button: {
-                text: "Buy Now",
-                href: "#contact"
-              },
-              imageSrc: "https://img.b2bpic.net/free-photo/tablet-makeup-supplies_23-2147710713.jpg",
-              imageAlt: "Tablet and makeup supplies"
-            },
-            {
-              name: "Creator Bundle",
-              price: "€19.99",
-              period: "one-time",
-              description: "The complete toolkit for professional creator scale.",
-              features: [
-                "100 Video Ideas",
-                "250 Video Hooks",
-                "50 Ready Scripts",
-                "Faceless Guide",
-                "30-Day Calendar"
-              ],
-              button: {
-                text: "Buy Now",
-                href: "#contact"
-              },
-              imageSrc: "https://img.b2bpic.net/free-photo/business-woman-working-office_23-2148162624.jpg",
-              imageAlt: "Business woman working in the office"
-            },
-            {
-              name: "Monthly Pass",
-              price: "€9.99",
-              period: "/month",
-              description: "Continuous fresh AI scripts and video templates.",
-              features: [
-                "Everything in Creator Bundle",
-                "New weekly content packs",
-                "Priority script updates",
-                "Creator community access"
-              ],
-              button: {
-                text: "Join Now",
+                text: "Start 3-Day Free Trial",
                 href: "#contact"
               },
               imageSrc: "https://img.b2bpic.net/free-photo/female-filmmaker-editing-montage-video-clips-with-creative-software_482257-119137.jpg",
@@ -490,7 +459,7 @@ export default function HomePage() {
               imageSrc: "https://img.b2bpic.net/free-photo/tech-expert-assessing-laptop-performance-talking-about-components_482257-116636.jpg"
             },
             {
-              quote: "Complete content creator bundle is easily the best investment I have made for my digital channel.",
+              quote: "The VIP creator membership is easily the best investment I have made for my digital channel.",
               name: "Lauren Price",
               role: "YouTuber, TechReview",
               metric: "100+ ideas",

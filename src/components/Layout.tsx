@@ -1,12 +1,10 @@
 import { Outlet } from "react-router-dom";
 import NavbarLoginTab from "@/components/navbars/NavbarLoginTab";
 import FooterSubscribeWordmark from "@/components/sections/footer/FooterSubscribeWordmark";
-import PurpleScrollWave from "@/components/ui/PurpleScrollWave";
 
 export default function Layout() {
   return (
     <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground" data-button="default" data-card="filled" data-pattern="none">
-      <PurpleScrollWave />
       <header data-webild-section="Header">
         <NavbarLoginTab
           brand="ViralVault AI"
@@ -33,7 +31,7 @@ export default function Layout() {
             }
           ]}
           primaryButton={{
-            text: "Get Bundle",
+            text: "Free Trial",
             href: "#pricing"
           }}
           secondaryButton={{
@@ -62,7 +60,7 @@ export default function Layout() {
                   href: "#services"
                 },
                 {
-                  text: "Creator Bundles",
+                  text: "VIP Membership",
                   href: "#pricing"
                 },
                 {
@@ -70,7 +68,7 @@ export default function Layout() {
                   href: "#services"
                 },
                 {
-                  text: "Starter Guides",
+                  text: "3-Day Free Trial",
                   href: "#pricing"
                 }
               ]
