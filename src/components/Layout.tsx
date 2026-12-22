@@ -1,12 +1,12 @@
 import { Outlet } from "react-router-dom";
 import NavbarLoginTab from "@/components/navbars/NavbarLoginTab";
 import FooterSubscribeWordmark from "@/components/sections/footer/FooterSubscribeWordmark";
-import PurpleScrollArrow from "@/components/ui/PurpleScrollArrow";
+import PurpleScrollWave from "@/components/ui/PurpleScrollWave";
 
 export default function Layout() {
   return (
     <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground" data-button="default" data-card="filled" data-pattern="none">
-      <PurpleScrollArrow />
+      <PurpleScrollWave />
       <header data-webild-section="Header">
         <NavbarLoginTab
           brand="ViralVault AI"
